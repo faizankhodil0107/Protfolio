@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+:root {
+    --bg: #0f1724;
+    --card: #0b1220;
+    --muted: #9aa4b2;
+    --accent: #06b6d4;
+    --glass: rgba(255, 255, 255, 0.03);
+    color-scheme: dark;
+    font-family: Inter, Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(180deg, var(--bg), #071023);
+    color: #e6eef6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 32px auto;
+    padding: 24px
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px
+}
+
+.brand {
+    display: flex;
+    gap: 12px;
+    align-items: center
+}
+
+.logo {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--accent), #7c3aed);
+    display: grid;
+    place-items: center;
+    font-weight: 700
+}
+
+h1 {
+    margin: 0;
+    font-size: 1.45rem
+}
+
+.lead {
+    margin: 4px 0 0;
+    color: var(--muted)
+}
+
+nav a {
+    color: var(--muted);
+    text-decoration: none;
+    margin-left: 12px
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 360px;
+    gap: 28px;
+    margin-top: 28px
+}
+
+.card {
+    background: var(--card);
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 6px 20px rgba(2, 6, 23, 0.6)
+}
+
+.intro h2 {
+    margin: 0 0 8px
+}
+
+.intro p {
+    color: var(--muted)
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px
+}
+
+.chip {
+    background: var(--glass);
+    padding: 8px 10px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    color: var(--muted)
+}
+
+.buttons {
+    margin-top: 14px;
+    display: flex;
+    gap: 10px
+}
+
+.btn {
+    background: linear-gradient(90deg, var(--accent), #7c3aed);
+    padding: 8px 12px;
+    border-radius: 8px;
+    color: #021024;
+    text-decoration: none;
+    font-weight: 600
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    color: var(--muted);
+    padding: 8px 12px;
+    border-radius: 8px;
+    text-decoration: none
+}
+
+.projects {
+    margin-top: 26px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px
+}
+
+.project {
+    padding: 14px;
+    border-radius: 10px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
+    border: 1px solid rgba(255, 255, 255, 0.03)
+}
+
+.project h3 {
+    margin: 0 0 8px;
+    font-size: 1.05rem
+}
+
+.project p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.92rem
+}
+
+.meta {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+.contact {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-top: 26px
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    background: transparent;
+    color: inherit
+}
+
+form button {
+    margin-top: 8px
+}
+
+#sent {
+    margin-top: 8px;
+    color: var(--muted);
+    display: none
+}
+
+footer {
+    margin-top: 28px;
+    color: var(--muted);
+    font-size: 0.9rem;
+    text-align: center;
+    padding: 14px
+}
+
+@media (max-width:980px) {
+    .hero {
+        grid-template-columns: 1fr
+    }
+
+    .projects {
+        grid-template-columns: repeat(2, 1fr)
+    }
+}
+
+@media (max-width:640px) {
+    .projects {
+        grid-template-columns: 1fr
+    }
+
+    .brand h1 {
+        font-size: 1.15rem
+    }
+
+    .logo {
+        width: 48px;
+        height: 48px
+    }
+}
+
+.project:hover {
+    transform: translateY(-6px);
+    transition: transform .22s
+}
